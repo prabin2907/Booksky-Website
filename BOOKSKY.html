@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booksky</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>Booksky</h1>
+    </div>
+
+    <div class="container">
+        <div class="book_container">
+            <h2>Rich Dad Poor Dad</h2>
+            <h5>Robert Doetovostky</h5>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Vel nemo iste officia voluptatibus velit. Nemo veritatis eum sit quam, neque dolorem ad temporibus quos at! Consequuntur ipsum modi neque, inventore magnam, corporis quos est quo quasi obcaecati autem cupiditate cum, in assumenda quibusdam enim et quae repudiandae. Enim, iure asperiores.</p>
+            <button onclick="deleteBook(event)">Delete</button>        
+        </div>
+    </div>
+    
+    <div class="popup_overlay"></div>
+    <div class="popup_box">
+        <h2>Add Book</h2>
+        <form>
+            <input type="text" placeholder="book title" id="book_title_input">
+            <input type="text" placeholder="book author" id="book_author_input">
+            <textarea placeholder="short description" id="book_description_input"></textarea>
+            <button id="add_book">Add</button>
+            <button id="cancel_popup">Cancel</button>
+        </form>
+    </div>
+
+    <button class="add_button" id="add_popup_button">+</button>
+
+    <script src="demo.js"></script>
+</body>
+</html>
